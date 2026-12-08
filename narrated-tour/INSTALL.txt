@@ -1,0 +1,11 @@
+narrated-tour: a Claude Code skill that makes narrated, animated presentations.
+
+Install:
+  1. Unzip this into ~/.claude/skills/ so you have ~/.claude/skills/narrated-tour/SKILL.md
+     (or into <repo>/.claude/skills/ to use it in one repo only).
+  2. Restart Claude Code, then run:  zsh ~/.claude/skills/narrated-tour/scripts/doctor.sh
+     It checks the Mac, ffmpeg, Node, the voice models and the screenshot browser, and prints
+     the fix for anything missing. The full setup is in SKILL.md, section 0.
+  3. Ask Claude for "a narrated tour of <your subject>".
+
+Needs an Apple Silicon Mac. The voices run locally; nothing is sent to a voice service.
